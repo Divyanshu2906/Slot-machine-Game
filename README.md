@@ -8,7 +8,7 @@ How it works
 
 Pick a bet (10, 50 or 100) and hit SPIN. If all three symbols on the middle row match, you win. You start with 1000 credits.
 
-You can spin by clicking the SPIN button, clicking the red ball on the lever, or pressing Space. The X button in the corner resets the game.
+You can spin by clicking the SPIN button, clicking the red ball on the lever, The X button in the corner resets the game.
 
 Payouts
 Symbol	Pays (x bet)
@@ -19,15 +19,14 @@ Cherry	5
 
 Rarer symbols show up less often, so the big payouts are harder to hit.
 
-Extras I added
+Extras I added (bonus features)
 Two cherries on the first two reels pay half your bet
 Jackpot message for triple 7
 Lever animation when you spin
 Winning symbols pulse and the win amount counts up
 Popups for resetting the game and running out of credits
-Running the build
 
-Just open the link above. To run it locally, go into Build/WebGL, start a local server (for example python -m http.server) and open it in your browser. Double-clicking index.html won't work because of browser restrictions.
+To play the game, Just open the link above. 
 
 To open the project, use Unity 6 and load Assets/Scenes/Main.unity.
 
