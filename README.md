@@ -40,3 +40,6 @@ Each reel reuses 5 symbol slots that loop around, so nothing gets created while 
 I kept the game logic (wallet, payouts, random picker) in plain C# classes, separate from the UI code. Symbols and payouts are ScriptableObjects, so I can tweak the balance without touching code.
 
 With the current weights the game pays back about 99% over time, and roughly 1 in 4 spins wins something.
+
+
+Note: Play the game in fullscreen for the best experience
