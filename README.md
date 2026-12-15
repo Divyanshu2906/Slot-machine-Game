@@ -10,12 +10,7 @@ Pick a bet (10, 50 or 100) and hit SPIN. If all three symbols on the middle row 
 
 You can spin by clicking the SPIN button, clicking the red ball on the lever, The X button in the corner resets the game.
 
-Payouts
-Symbol	Pays (x bet)
-7	100
-BAR	25
-Bell	10
-Cherry	5
+
 
 Rarer symbols show up less often, so the big payouts are harder to hit.
 
