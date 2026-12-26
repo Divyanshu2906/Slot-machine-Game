@@ -37,3 +37,11 @@ A simple 3-reel slot machine I made in Unity 6
 - C#
 
 **Web build:** https://divyanshu-khoiya29.itch.io/slot-machine-game
+
+**Gameplay video:** https://youtu.be/Q6NLC0KyHI8
+
+
+##Screenshots
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-26 153845" src="https://github.com/user-attachments/assets/1ee3bae8-3cc3-40c9-84d2-901b178358e4" />
+
